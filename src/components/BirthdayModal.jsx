@@ -46,6 +46,9 @@ function BirthdayModal({setStep}) {
 
         if (isValid) {
         setShowSnack(true)
+        setTimeout(() => {
+         setStep(1)   
+        }, 2200);
         }
     };
 

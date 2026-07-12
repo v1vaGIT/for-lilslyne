@@ -114,6 +114,8 @@ function RoseModal({setStep, setRoseAmount}) {
                     onClick={() => {
                         if (validate()) {
                          setShowSnack(true)
+                         setRoseAmount(Number(value))
+                         setTimeout(() => {setStep(2)}, 2200);
                         }
                     }}
                     >
